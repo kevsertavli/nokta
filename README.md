@@ -1,50 +1,35 @@
-# Welcome to your Expo app 👋
+# Nokta — Dot Capture & Enrich
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Track Selection
+**Track A — Dot Capture & Enrich**
 
-## Get started
+## Demo & Testing
+- **Expo QR Link**: run `npx expo start` to scan.
+- **60-Second Demo Video**: `[Insert Link to Demo Video Here]`
 
-1. Install dependencies
+## Setup Instructions
+1. Run `npm install` to install dependencies.
+2. Run `npx expo start` to boot up the Metro bundler.
+3. Use the Expo Go app on your phone or an emulator to scan the QR code.
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+## Generating the APK
+Note: This project is configured to generate an `.apk` file using Expo EAS. 
+Run the following command (requires EAS CLI and an Expo account):
 ```bash
-npm run reset-project
+eas build -p android --profile preview
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Decision Log
+- **Why this track?** Track A focuses on a single, extremely high-leverage flow. Capturing raw thoughts and instantly structuring them into professional specs provides immediate, undeniable value to the user.
+- **Why this UI?** A dark, minimal, "card-based" interface feels modern, premium, and distraction-free. The vibrant purple accent (`#8B5CF6`) gives it a state-of-the-art "AI tool" vibe without being overwhelming.
+- **AI Tool Usage Log:** 
+  - Designed the initial prompt mapping using structural logic (Problem, User, Solution, Scope, Constraints, Differentiation).
+  - Used simulated network delays and local hardcoded logic for the AI Mock Service to guarantee a 100% flawless 60-second demo, avoiding any unexpected ChatGPT rate limits or API key exposure during review.
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Engineering Trace (Commits)
+Please see the Git history for the 5 meaningful commits:
+1. `init project`
+2. `UI setup` (Navigation, layout, base theme config)
+3. `AI integration` (Zustand state store + AI mock service)
+4. `question flow` (Sequential engineering questions)
+5. `spec generation` (Final UI presentation and share utility)
